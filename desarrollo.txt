@@ -1,0 +1,14 @@
+avanza con la fase 1
+entrégame todos los archivos listos para descargar. 
+Si necesitas revisar un archivo de fases anteriores dime cuál y te entrego todo su contenido antes de generar nuevos archivos. No avances hasta revisar su contenido para generar los nuevos archivos
+No alucines, no asumas nada, no inventes, sin ambigüedades, claro y conciso
+
+entrégame todos los archivos completos y listos para descargar y si actualizas algo, devuélveme el archivo completo, actualizado y verificado
+
+
+##Pendientes de Fases:
+Fase 1
+Para activar /supabase/schema.sql En Supabase, abre el SQL Editor, pega todo supabase/schema.sql y pulsa Run.
+Si aún no lo hiciste, inserta tu correo de superadmin con la instrucción que está al final de schema.sql.
+
+
